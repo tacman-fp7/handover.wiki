@@ -2,7 +2,7 @@
 
 **handover** is a repo for handover task.
 
-# Pipeline (attempt)
+# Pipeline (tentative)
 
 The pipeline to be implemented and designed is shown in the following figure:
 
