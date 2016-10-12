@@ -2,7 +2,7 @@
 
 This page collects the weekly tasks to be accomplished before the following meeting.
 
-## 1. Object selection (before November, 18th)
+## 1. Object selection (before October, 18th)
 
 * Test which object the iCub is capable of  handling with fingers (e.g. rotating them).
 * Analyze grasping properties.
