@@ -8,3 +8,10 @@ This page collects the weekly tasks to be accomplished before the following meet
 * Analyze grasping properties.
 * Study full and segmented point clouds on the object in the hand.
 * Check that rotating the object using the wrist doesn't affect grasp stability
+
+##2. before October, 25th (tentative)
+* acquire point clouds with [`dispblobber`](https://github.com/robotology/segmentation/tree/master/dispBlobber)
+ together with tactile data and kinematic information
+* acquire probabilistic model of iCub hand colour
+* test MUPF algorithm on acquired point clouds
+* update grey filter with the probabilistic model
