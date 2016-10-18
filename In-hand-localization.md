@@ -11,10 +11,10 @@ The code can be divided in three main modules
 
 ## `segmentation-module`
 
-* extract point cloud using disparity map
-* it's possible to follow Tanis' heuristic for rejecting points belonging to the hand (it's better to generalize)
+* extract point cloud using disparity map ( `dispblobber`)
+* hand removal through a probabilistic model of color hand (color filter, with offline learning)
 * point cloud to be sent and saved
-* see how to filter the point cloud
+* other filters (?)
 
 ## `localization-module`
 
