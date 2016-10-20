@@ -2,10 +2,11 @@
 
 soft objects, maybe coming from YCB object and model set.
 Object selection (in progress):
+* the following objects fell or moved most of times when stable grasps were performed and the forearm was rotated. Despite this, it is worth taking them into consideration because if the grasp stability will be improved they may become suitable for the handover task.
 
 ![First subset of objects](https://github.com/tacman-fp7/handover/blob/dc229fae663f66be0b7d25fab85fcdaf95c41566/misc/objects/almost_stable_objects.jpg)
 
-Objects that can be grasped in a stable way so far:
+* the following objects rarely fell or moved when stable grasps were performed and the forearm was rotated. Specifically, the brown toy turned out to be the best one in these terms (due to its softness).
 
 ![Second subset of objects (stable grasping)](https://github.com/tacman-fp7/handover/blob/dc229fae663f66be0b7d25fab85fcdaf95c41566/misc/objects/stable_objects.jpg)
 
