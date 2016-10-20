@@ -15,3 +15,4 @@ This page collects the weekly tasks to be accomplished before the following meet
 * acquire probabilistic model of iCub hand colour
 * test MUPF algorithm on acquired point clouds
 * update grey filter with the probabilistic model
+* install the ATI force sensors and use them to manage the different sensitivity of the fingertips 
