@@ -18,7 +18,7 @@ This page collects the weekly tasks to be accomplished before the following meet
 * install the ATI force sensors and use them to manage the different sensitivity of the fingertips 
 
 
-##3. before October, 31th (tentative)
+##3. before November, 2nd (tentative)
 * new data acquisition (after vision-kinematics calibration)
 * to use tactile data for segmentation
 * how to weight differently tactile and vision measurements (weights, likelihoods, different regions)
