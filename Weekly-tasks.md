@@ -15,6 +15,8 @@ This page collects the weekly tasks to be accomplished before the following meet
 * acquire probabilistic model of iCub hand colour
 * test MUPF algorithm on acquired point clouds
 * update grey filter with the probabilistic model
+* how to work with difference in sensitivity of fingertips
+* to modify GMM for handover task (new target pose, including arm and without changing in-hand object pose)
 
 ##3. before October, 31th (tentative)
 * new data acquisition (after vision-kinematics calibration)
