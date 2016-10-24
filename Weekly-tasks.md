@@ -20,6 +20,7 @@ This page collects the weekly tasks to be accomplished before the following meet
 
 ##3. before October, 31th (tentative)
 * new data acquisition (after vision-kinematics calibration)
+* to use tactile data for segmentation
 * how to weight differently tactile and vision measurements (weights, likelihoods, different regions)
 * probabilistic model of hand colour (in parallel)
 * test MUPF with acquired clouds (different set of measurements)
