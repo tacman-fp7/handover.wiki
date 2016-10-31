@@ -1,10 +1,10 @@
 # Description
 
-This page contains information about the High Level Controller. Specifically, it shows its behavior when particular conditions occur. Only the case of three-finger grasp is taken into consideration.
+This page contains information about the high level controller. Specifically, it shows its behavior when particular conditions occur. Only the case of three-finger grasp is taken into consideration.
 
 # Definition
 
-First a short definition. The High Level Controller (or supervisor) is a P.I.D. controller which coordinates the thumb, the index finger and the middle finger in order to achieve a desired grip strength `gs` and a desired hand position. This is done by controlling a variable `u` whose value determines the target references at the low level controllers in the following way:
+First a short definition. The high level controller (or supervisor) is a P.I.D. controller which coordinates the thumb, the index finger and the middle finger in order to achieve a desired grip strength `gs` and a desired hand position. This is done by controlling a variable `u` whose value determines the target references at the low level controllers in the following way:
 
 `thumb_ref = gs - k'u`
 
@@ -39,7 +39,7 @@ In case of different sensitivities between the index and the middle fingers, it 
 * in the first case, it is more likely that the finger with the highest sensitivity detaches from the object due to hysteresis (see section above), since the hysteresis effect typically grows with sensitivity.
 * in the second case, in case of a considerable difference of sensitivity, the transition phase before the equilibrium may lead to instability.
 
-### External force on a fingertip
+### External force applied to a fingertip
 
 If an external force is applied to a fingertip, the low-level controller "believes" that such force is actually applied to the object, so it sends less and less pwm to the motor. In case of index or middle finger, the finger may simply detach from the object. In case of the thumb the effect depends on how much force is applied: if a light force is applied, the thumb's backward movement is promptly counteracted by the high level controller, so nothing apparently happens; if a considerable force is applied, the high level controller may take time to counteract such movement, so the thumb may actually move backwards for a while before going back to the original position. In addiction, the counteraction process may imply a strong reduction of the force references at the index and middle fingers, so that one/both of them may detach from the object due to hysteresis. Everything goes back slowly to normal when there is no more external force applied.
 
@@ -55,7 +55,7 @@ If the forearm rotates around the axis parallel to itself (we now suppose 90 deg
 * The finger(s) above the object may detach from it, either during a transient phase or permanently.
 * The object may move down and the hand position may be far from the target one, either during a transient phase or permanently.
 
-### External force on the object
+### External force applied to the object
 		
 If an external force is applied to the object, the force reference at the finger(s) that can counteract such force is increased . If this external force is too high, the other finger(s) (pushing in the same direction of the external force) may detach from the object, because the high level controller make its force reference go below the hysteresis threshold.
 		
