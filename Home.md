@@ -12,3 +12,12 @@ Each task in the pipeline will be tackled as a different project.
 On the right, some ideas and comments are outlined.
 
 
+## Strategies
+ 
+Three different scenarios (and strategies) can considered:
+
+1. long objects
+2. joints between the two hands (medium objects)
+3. object dropping from one hand to the other (small objects)
+
+
