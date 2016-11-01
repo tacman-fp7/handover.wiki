@@ -15,3 +15,6 @@ Object selection (in progress):
 1. long objects
 2. joints between the two hands (medium objects)
 3. object dropping from one hand to the other (small objects)
+
+## Fingers positions
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses1.png) ![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses2.png)
