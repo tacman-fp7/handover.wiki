@@ -17,4 +17,8 @@ Object selection (in progress):
 3. object dropping from one hand to the other (small objects)
 
 ## Fingers positions
-![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses1.png) ![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses2.png)
+In the following pictures, the robot hand is represented by a point cloud, whereas the fingers positions with 3 red points. A white circle highlights the thumb positions. The three pictures show three different views, in order to make clearer how the relative position between the cloud and the three points is.
+
+We focus the attention on the thumb position, since it is the only finger not occluded by vision. But even the other two points representing the index and middle positions are consistent with the real poses.
+
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses1.png) ![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses2.png) ![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses3.png)
