@@ -21,4 +21,6 @@ In the following pictures, the robot hand (holding an object) is represented by 
 
 We focus the attention on the thumb position, since it is the only finger not occluded by vision. But even the other two points representing the index and middle positions are consistent with the real poses.
 
-![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses1.png) ![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses2.png) ![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses3.png)
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses3.png)
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses2.png) 
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses1.png)
