@@ -21,10 +21,18 @@ We focus the attention on the thumb position, since it is the only finger not oc
 
 ## Filtered Point Clouds
 
+Point cloud obtained after **hand-filter**:
+
 ![](https://github.com/tacman-fp7/handover/blob/master/wiki/no-filter.png)
 
+Point cloud obtained after **gray-filter**. The selected points are coloured in blue: 
 
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/gray-filter.png)
+
+Point cloud obtained after **spatial-filter**. The selected points are coloured in red:
 
 ![](https://github.com/tacman-fp7/handover/blob/master/wiki/gray-spatial-filter.png)
+
+Point cloud after **volume-filter**. The selected points are coloured in yellow:
 
 ![](https://github.com/tacman-fp7/handover/blob/master/wiki/all-filters.png)
