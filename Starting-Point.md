@@ -17,7 +17,7 @@ Object selection (in progress):
 3. object dropping from one hand to the other (small objects)
 
 ## Fingers positions
-In the following pictures, the robot hand is represented by a point cloud, whereas the fingers positions with 3 red points. A white circle highlights the thumb positions. The three pictures show three different views, in order to make clearer how the relative position between the cloud and the three points is.
+In the following pictures, the robot hand (holding an object) is represented by a point cloud and the finger positions with three red points. A white circle highlights the thumb position. The pictures show three different views, in order to make clearer how the relative position between the cloud and the three points is.
 
 We focus the attention on the thumb position, since it is the only finger not occluded by vision. But even the other two points representing the index and middle positions are consistent with the real poses.
 
