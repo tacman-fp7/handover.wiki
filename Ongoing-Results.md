@@ -18,3 +18,13 @@ We focus the attention on the thumb position, since it is the only finger not oc
 ![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses3.png)
 ![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses2.png) 
 ![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses1.png)
+
+## Filtered Point Clouds
+
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/no-filter.png)
+
+
+
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/gray-spatial-filter.png)
+
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/all-filters.png)
