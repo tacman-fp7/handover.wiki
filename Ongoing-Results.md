@@ -10,12 +10,6 @@ Object selection (in progress):
 
 ![Second subset of objects (stable grasping)](https://github.com/tacman-fp7/handover/blob/dc229fae663f66be0b7d25fab85fcdaf95c41566/misc/objects/stable_objects.jpg)
 
-## Strategies
-
-1. long objects
-2. joints between the two hands (medium objects)
-3. object dropping from one hand to the other (small objects)
-
 ## Fingers positions
 In the following pictures, the robot hand (holding an object) is represented by a point cloud and the finger positions with three red points. A white circle highlights the thumb position. The pictures show three different views, in order to make clearer how the relative position between the cloud and the three points is.
 
