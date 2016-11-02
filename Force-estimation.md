@@ -2,7 +2,6 @@ This page details the progress of the force estimation using Gaussian processes.
 
 # Proof of concept experiment
 
-A 
 ## Setup
 
 ### The components
