@@ -31,4 +31,5 @@ This page collects the weekly tasks to be accomplished before the following meet
 * data acquisition (after deth2kin)
 * MUPF with two different covariances (vision and tactile)
 * think about how to grasp the objects (graspIt or grasping planners?)
-* GMM: new orientation
+* train a new GMM with the aim of rotating the object
+* deal with the difference of sensitivity of the fingertips
