@@ -1,12 +1,12 @@
 We collect here info on weekly tasks that are due on the following dates.
 
-## 1. Due on 18/10/2016
+#### 1. Due on 18/10/2016
 - [x] Test which objects the iCub is capable of handling with fingers (e.g. rotating them).
 - [x] Analyze grasping properties.
 - [x] Study full and segmented point clouds on the object in the hand.
 - [x] Check that rotating the object using the wrist doesn't affect grasp stability
 
-## 2. Due on 25/10/2016
+#### 2. Due on 25/10/2016
 - [x] Acquire point clouds with [`dispblobber`](https://github.com/robotology/segmentation/tree/master/dispBlobber)
  together with tactile data and kinematic information.
 - [ ] Acquire probabilistic model of iCub hand colour.
@@ -14,7 +14,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] Update **grey filtering** with the probabilistic model.
 - [x] Install the ATI force sensors and use them to manage the different sensitivity of the fingertips 
 
-## 3. Due on 02/11/2016
+#### 3. Due on 02/11/2016
 - [ ] New data acquisition (after vision-kinematics calibration)
 - [ ] Use tactile data for segmentation.
 - [x] How to weigh differently tactile and vision measurements (weights, likelihoods, different regions).
@@ -23,7 +23,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] How to work with difference in sensitivity of fingertips.
 - [ ] Modify **GMM** for handover (new target pose, including arm and without changing in-hand object pose).
 
-## 4. Due on 11/11/2016
+#### 4. Due on 11/11/2016
 - [ ] Data acquisition (after **depth2kin**).
 - [ ] MUPF with two different covariances (vision and tactile).
 - [ ] Think about how to grasp the objects (graspIt or grasping planners?).
