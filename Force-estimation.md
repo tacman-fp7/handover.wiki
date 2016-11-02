@@ -12,8 +12,8 @@ This page details the progress of the force estimation using Gaussian processes.
 ### Data collection procedure
 1. The force torque sensor was used to apply arbitrary forces to random locations on the fingertip
 2. A Gaussian process regression model was trained with
-    input: twelve taxel values
-    target: the magnitude of the resultant force from the force/torque data
+    * input: twelve taxel values
+    * target: the magnitude of the resultant force from the force/torque data
 
 
 
