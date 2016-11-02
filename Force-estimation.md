@@ -16,5 +16,5 @@ This page details the progress of the force estimation using Gaussian processes.
     * target: the magnitude of the resultant force from the force/torque data
 
 ## Results
-
+![Left index finger random locations](https://github.com/tacman-fp7/handover/blob/master/wiki/forceEstimation/proofOfConcept/leftIndexRandomLocation.png)
 
