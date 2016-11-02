@@ -15,24 +15,24 @@ In the following pictures, the robot hand (holding an object) is represented by 
 
 We focus the attention on the thumb position, since it is the only finger not occluded by vision. But even the other two points representing the index and middle positions are consistent with the real poses.
 
-![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses3.png)
-![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses2.png) 
-![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses1.png)
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses3.jpeg)
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses2.jpeg) 
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/fingers-poses1.jpeg)
 
 ## Filtered Point Clouds
 
 Point cloud obtained after **hand-filter**:
 
-![](https://github.com/tacman-fp7/handover/blob/master/wiki/no-filter.png)
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/no-filter.jpeg)
 
 Point cloud obtained after **gray-filter**. The selected points are coloured in blue: 
 
-![](https://github.com/tacman-fp7/handover/blob/master/wiki/gray-filter.png)
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/gray-filter.jpeg)
 
 Point cloud obtained after **spatial-filter**. The selected points are coloured in red:
 
-![](https://github.com/tacman-fp7/handover/blob/master/wiki/gray-spatial-filter.png)
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/gray-spatial-filter.jpeg)
 
 Point cloud after **volume-filter**. The selected points are coloured in yellow:
 
-![](https://github.com/tacman-fp7/handover/blob/master/wiki/all-filters.png)
+![](https://github.com/tacman-fp7/handover/blob/master/wiki/all-filters.jpeg)
