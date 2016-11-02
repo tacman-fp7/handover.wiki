@@ -15,7 +15,7 @@ The code can be divided in two main modules
     1.  **hand filter**: all points not belonging to a certain sphere around the hand position are discarded (robustness of point cloud extraction)
     2.  **gray filter:** points belonging to the hand are discarded (by using color information). _Possible extension_: to use a probabilistic map of the hand color
     3. **spatial filter**: discards points with low density
-    4.  **volume filter**: discars points contained in a cylinder modelling the module graspable by the three fingers
+    4.  **volume filter**: selects points contained in a cylinder modelling the module graspable by the three fingers
 * the filters can be enabled or not
 * fingers positions are obtained from the kinematics: new function of [`iCubFinger::getChainJoints()`](https://github.com/robotology/icub-main/blob/devel/src/libraries/iKin/src/iKinFwd.cpp#L2103). More detailes about how to use `getChainJoints()` are available [here](https://github.com/robotology/QA/issues/152). Some examples of fingers poses are shown [at this page](https://github.com/tacman-fp7/handover/wiki/Starting-Point#fingers-positions).
 
