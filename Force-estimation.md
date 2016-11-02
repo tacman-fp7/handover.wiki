@@ -15,5 +15,6 @@ This page details the progress of the force estimation using Gaussian processes.
     * input: twelve taxel values
     * target: the magnitude of the resultant force from the force/torque data
 
+## Results
 
 
