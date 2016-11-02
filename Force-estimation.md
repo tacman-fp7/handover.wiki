@@ -1,2 +1,20 @@
 This page details the progress of the force estimation using Gaussian processes.
 
+# Proof of concept experiment
+
+A 
+## Setup
+
+### The components
+* The Black iCub
+* The force-cop-estimation module
+* The ATI Nano-17 force/torque sensor
+
+### Data collection procedure
+1. The force torque sensor was used to apply arbitrary forces to random locations on the fingertip
+2. A Gaussian process regression model was trained with
+    input: twelve taxel values
+    target: the magnitude of the resultant force from the force/torque data
+
+
+
