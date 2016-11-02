@@ -27,7 +27,7 @@ This page collects the weekly tasks to be accomplished before the following meet
 * how to work with difference in sensitivity of fingertips
 * to modify GMM for handover task (new target pose, including arm and without changing in-hand object pose)
 
-##4.before November, 11th
+##4. before November, 11th
 * data acquisition (after deth2kin)
 * MUPF with two different covariances (vision and tactile)
 
