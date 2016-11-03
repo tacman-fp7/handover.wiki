@@ -18,7 +18,7 @@ This page details the progress of the force estimation using Gaussian processes.
 ## Results
 
 ### Left hand index finger random locations
-![Left index finger random locations](https://github.com/tacman-fp7/handover/blob/master/wiki/forceEstimation/proofOfConcept/leftIndexRandomLocation.png)
+![Left index finger random locations](https://cloud.githubusercontent.com/assets/10450269/19962909/4218654c-a1ba-11e6-94a6-445c7ce64b0f.png)
 
 ### Left hand index finger at the tip of the finger (taxel 7)
 ![Left index finger tip sensor](https://github.com/tacman-fp7/handover/blob/master/wiki/forceEstimation/proofOfConcept/leftIndexTip.png)
