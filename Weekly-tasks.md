@@ -25,7 +25,7 @@ We collect here info on weekly tasks that are due on the following dates.
 
 #### 4. Due on 11/11/2016
 - [x] Data acquisition with new `getChainJoints()`. Examples of point clouds acquired are available [here](https://github.com/tacman-fp7/handover/issues/1#issuecomment-255342167)
-- [ ] New data acquisition after **depth2kin**
+- [ ] New data acquisition after **depth2kin** (is it necessary??)
 - [x] Test MUPF on data (with and without touch). Examples of pose estimation are available [here](https://github.com/tacman-fp7/handover/issues/10)
 - [x] MUPF with two different covariances (vision and tactile).
 - [ ] Think about how to grasp the objects (graspIt or grasping planners?).
