@@ -21,7 +21,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Probabilistic model of hand colour (in parallel).
 - [ ] Test MUPF with acquired clouds (different set of measurements).
 - [ ] How to work with difference in sensitivity of fingertips.
-- [ ] Modify **GMM** for handover (new target pose, including arm and without changing in-hand object pose).
+- [x] Investigate the problem of grasp stability when the forearm is rotated and, if needed, train a different GMM
 
 #### 4. Due on 11/11/2016
 - [ ] Data acquisition (after **depth2kin**).
