@@ -20,7 +20,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] How to weigh differently tactile and vision measurements (weights, likelihoods, different regions).
 - [x] Probabilistic model of hand colour (in parallel).
 - [ ] Test MUPF with acquired clouds (different set of measurements).
-- [ ] How to work with difference in sensitivity of fingertips.
+- [ ] Deal with the difference of sensitivity of the fingertips.
 - [x] Investigate the problem of grasp stability when the forearm is rotated and, if needed, train a different GMM
 
 #### 4. Due on 11/11/2016
