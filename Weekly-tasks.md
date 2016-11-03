@@ -24,7 +24,9 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Investigate the problem of grasp stability when the forearm is rotated and, if needed, train a different GMM
 
 #### 4. Due on 11/11/2016
-- [ ] Data acquisition (after **depth2kin**).
+- [x] Data acquisition with new `getChainJoints()`.
+- [ ] New data acquisition after **depth2kin**
+- [ ] Test MUPF on data (with and without touch)
 - [ ] MUPF with two different covariances (vision and tactile).
 - [ ] Think about how to grasp the objects (graspIt or grasping planners?).
 - [ ] Train a new GMM with the aim of rotating the object.
