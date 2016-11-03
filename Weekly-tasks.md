@@ -8,7 +8,7 @@ We collect here info on weekly tasks that are due on the following dates.
 
 #### 2. Due on 25/10/2016
 - [x] Acquire point clouds with [`dispblobber`](https://github.com/robotology/segmentation/tree/master/dispBlobber)
- together with tactile data and kinematic information.
+ together with tactile data and kinematic information. On going results available [here.](https://github.com/tacman-fp7/handover/issues/3#issuecomment-258155086)
 - [ ] Acquire probabilistic model of iCub hand colour.
 - [ ] Test MUPF algorithm on acquired point clouds.
 - [ ] Update **grey filtering** with the probabilistic model.
@@ -16,9 +16,9 @@ We collect here info on weekly tasks that are due on the following dates.
 
 #### 3. Due on 02/11/2016
 - [ ] New data acquisition (after vision-kinematics calibration)
-- [ ] Use tactile data for segmentation.
+- [x] Use tactile data for segmentation.
 - [x] How to weigh differently tactile and vision measurements (weights, likelihoods, different regions).
-- [x] Probabilistic model of hand colour (in parallel).
+- [ ] Probabilistic model of hand colour (in parallel).
 - [ ] Test MUPF with acquired clouds (different set of measurements).
 - [ ] Deal with the difference of sensitivity of the fingertips.
 - [x] Investigate the problem of grasp stability when the forearm is rotated and, if needed, train a different GMM
