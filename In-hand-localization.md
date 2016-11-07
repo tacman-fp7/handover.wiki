@@ -26,4 +26,5 @@ The code can be divided in two main modules
 * tactile measurements & point cloud [work in progress]
 * save the pose in a proper way (hand frame)
 * down-sampling of the point cloud
+* [possible] tactile recognition among a few object models
 
