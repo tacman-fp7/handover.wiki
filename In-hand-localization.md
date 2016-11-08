@@ -19,6 +19,12 @@ The code can be divided in two main modules
 * the filters can be enabled or not
 * fingers positions are obtained from the kinematics: new function of [`iCubFinger::getChainJoints()`](https://github.com/robotology/icub-main/blob/devel/src/libraries/iKin/src/iKinFwd.cpp#L2103). More detailes about how to use `getChainJoints()` are available [here](https://github.com/robotology/QA/issues/152). Some examples of fingers poses are shown [at this page](https://github.com/tacman-fp7/handover/wiki/Starting-Point#fingers-positions).
 
+### Code structure
+
+* a unique module that **acquires data** (point clouds and tactile data) and **filters** them
+* two modality: **online** (data are actually acquired) and **offline** (data are read from files)
+* `thrift` service that puts together all the services provided by each module + services from online acquisition and filtering 
+
 
 ## `localization-module`
 
