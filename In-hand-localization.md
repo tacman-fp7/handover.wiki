@@ -21,6 +21,8 @@ The code can be divided in two main modules
 
 ### Code structure
 
+A outline of the code structure is available [here](https://github.com/tacman-fp7/handover/issues/3#issuecomment-259714641)
+
 * a unique module that **acquires data** (point clouds and tactile data) and **filters** them
 * two modality: **online** (data are actually acquired) and **offline** (data are read from files)
 * `thrift` service that puts together all the services provided by each module + services from online acquisition and filtering 
