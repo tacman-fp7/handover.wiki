@@ -28,9 +28,8 @@ The code can be divided in two main modules
 
 ## `localization-module`
 
-* tactile-localization to be engineered for this task
-* tactile measurements & point cloud [work in progress]
-* save the pose in a proper way (hand frame)
+* tactile-localization to be engineered for **recognition** task
+* tactile measurements & point cloud 
+* save the pose in a proper way (**to be specified**)
 * down-sampling of the point cloud
-* [possible] tactile recognition among a few object models
 
