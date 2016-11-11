@@ -28,7 +28,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] New data acquisition after **depth2kin** (is it necessary??)
 - [x] Test MUPF on data (with and without touch). Examples of pose estimation are available in [#10](../issues/10)
 - [x] MUPF with two different covariances (vision and tactile).
-- [ ] Think about how to grasp the objects (graspIt or grasping planners?).
+- [ ] Think about how to grasp the objects (graspIt or grasping planners?) (some ideas in [project #5](https://github.com/tacman-fp7/handover/projects/6)).
 - [x] Train a new GMM with the aim of rotating the object (see [#8](../issues/8))
 - [X] Deal with the difference of sensitivity of the fingertips (see [#6](../issues/6))
 
