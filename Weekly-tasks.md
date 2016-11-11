@@ -24,9 +24,9 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Investigate the problem of grasp stability when the forearm is rotated and, if needed, train a different GMM
 
 #### 4. Due on 11/11/2016
-- [x] Data acquisition with new `getChainJoints()`. Examples of point clouds acquired are available [here](https://github.com/tacman-fp7/handover/issues/1#issuecomment-255342167)
+- [x] Data acquisition with new `getChainJoints()`. Examples of point clouds acquired are available in [#1](../issues/1#issuecomment-255342167)
 - [ ] New data acquisition after **depth2kin** (is it necessary??)
-- [x] Test MUPF on data (with and without touch). Examples of pose estimation are available [here](https://github.com/tacman-fp7/handover/issues/10)
+- [x] Test MUPF on data (with and without touch). Examples of pose estimation are available in [#10](../handover/issues/10)
 - [x] MUPF with two different covariances (vision and tactile).
 - [ ] Think about how to grasp the objects (graspIt or grasping planners?).
 - [x] Train a new GMM with the aim of rotating the object (see [#8](../issues/8))
