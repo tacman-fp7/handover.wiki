@@ -31,3 +31,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] Think about how to grasp the objects (graspIt or grasping planners?).
 - [x] Train a new GMM with the aim of rotating the object (see [#8](../issues/8))
 - [X] Deal with the difference of sensitivity of the fingertips (see [#6](../issues/6))
+
+#### 5. Due on ??
+- [ ] Intensive tests on point cloud acquisition, filtering and localization. (see [#12](https://github.com/tacman-fp7/handover/issues/12#issuecomment-259946124))
+- [ ] Object recognition: how to launch more MUPFs in parallel (see [#11](https://github.com/tacman-fp7/handover/issues/11#issue-188008762))
