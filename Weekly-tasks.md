@@ -8,7 +8,7 @@ We collect here info on weekly tasks that are due on the following dates.
 
 #### 2. Due on 25/10/2016
 - [x] Acquire point clouds with [`dispblobber`](https://github.com/robotology/segmentation/tree/master/dispBlobber)
- together with tactile data and kinematic information. On going results available [here.](https://github.com/tacman-fp7/handover/issues/3#issuecomment-258155086)
+ together with tactile data and kinematic information. On going results are available in [#3](../issues/3#issuecomment-258155086).
 - [ ] Acquire probabilistic model of iCub hand colour.
 - [ ] Test MUPF algorithm on acquired point clouds.
 - [ ] Update **grey filtering** with the probabilistic model.
