@@ -32,6 +32,10 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Train a new GMM with the aim of rotating the object (see [#8](../issues/8))
 - [X] Deal with the difference of sensitivity of the fingertips (see [#6](../issues/6))
 
-#### 5. Due on ??
+#### 5. Due on 25/11/2016
 - [ ] Intensive tests on point cloud acquisition, filtering and localization. (see [#12](https://github.com/tacman-fp7/handover/issues/12#issuecomment-259946124))
 - [ ] Object recognition: how to launch more MUPFs in parallel (see [#11](https://github.com/tacman-fp7/handover/issues/11#issue-188008762))
+- [ ] Grasping pose approach (idea n1 [project #5](https://github.com/tacman-fp7/handover/projects/6))
+- [ ] Annotate two models 
+- [ ] Have a look to Roncone's work (close chain: how to invert chain)
+
