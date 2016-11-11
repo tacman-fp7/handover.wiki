@@ -30,4 +30,4 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] MUPF with two different covariances (vision and tactile).
 - [ ] Think about how to grasp the objects (graspIt or grasping planners?).
 - [x] Train a new GMM with the aim of rotating the object (see [#8](../issues/8))
-- [ ] Deal with the difference of sensitivity of the fingertips.
+- [X] Deal with the difference of sensitivity of the fingertips (see [#6](../issues/6))
