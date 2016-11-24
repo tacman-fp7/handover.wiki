@@ -35,7 +35,7 @@ We collect here info on weekly tasks that are due on the following dates.
 #### 5. Due on 25/11/2016
 - [ ] Intensive tests on point cloud acquisition, filtering and localization. (see [#12](https://github.com/tacman-fp7/handover/issues/12#issuecomment-259946124))
 - [ ] Object recognition: how to launch more MUPFs in parallel (see [#11](https://github.com/tacman-fp7/handover/issues/11#issue-188008762))
-- [ ] Grasping pose approach (idea n1 [project #5](https://github.com/tacman-fp7/handover/projects/6))
-- [ ] Annotate two models 
+- [ ] Grasping pose approach (see [#15](https://github.com/tacman-fp7/handover/issues/15#issuecomment-262819697))
+- [x] Annotate two models (see [#14](https://github.com/tacman-fp7/handover/issues/14#issuecomment-262818224))
 - [ ] Have a look to Roncone's work (close chain: how to invert chain)
 
