@@ -39,3 +39,8 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Annotate two models (see [#14](https://github.com/tacman-fp7/handover/issues/14#issuecomment-262818224))
 - [ ] Have a look to Roncone's work (close chain: how to invert chain)
 
+#### 6. Due on 29/11/2016
+- [ ] Grasp with Roncone's work
+- [ ] Grasp with object in the first hand in a stable and fixed position
+
+
