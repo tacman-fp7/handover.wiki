@@ -40,8 +40,8 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] Have a look to Roncone's work (close chain: how to invert chain)
 
 #### 6. Due on 29/11/2016
-- [ ] Approach with object in the first hand in a stable and fixed position (see [approach n1 project #3](https://github.com/tacman-fp7/handover/projects/3))
-- [ ] Approach with Roncone's work (see [approach n2 project #3](https://github.com/tacman-fp7/handover/projects/3))
+- [ ] Grasp with object in the first hand in a stable and fixed position  (see [#15](https://github.com/tacman-fp7/handover/issues/15#issuecomment-262819697))
+- [ ] Grasp with Roncone's work 
 
 
 
