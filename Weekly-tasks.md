@@ -46,6 +46,7 @@ We collect here info on weekly tasks that are due on the following dates.
 
 #### 7. Due on 05/12/2016
 - [ ] Pose selection (invert kinematics, issue on QA)
+- [ ] Fix limits of coarse filter (enhanchement)
 - [ ] Check Darmstadt tools
 - [ ] Design of experiments (Massimo)
 
