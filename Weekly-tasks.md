@@ -44,5 +44,10 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] Grasp with Roncone's work 
 - [x] Have a look to Roncone's work (close chain: how to invert chain)
 
+#### 7. Due on 05/12/2016
+- [ ] Pose selection (invert kinematics, issue on QA)
+- [ ] Check Darmstadt tools
+- [ ] Design of experiments (Massimo)
+
 
 
