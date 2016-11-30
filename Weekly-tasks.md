@@ -45,7 +45,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Have a look to Roncone's work (close chain: how to invert chain)
 
 #### 7. Due on 05/12/2016
-- [ ] Pose selection (invert kinematics, issue on QA)
+- [ ] Pose selection (invert kinematics, see these [instructions](https://github.com/robotology/QA/issues/158))
 - [ ] Fix limits of coarse filter (enhanchement)
 - [ ] Check Darmstadt tools
 - [ ] Design of experiments (Massimo)
