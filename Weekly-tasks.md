@@ -42,6 +42,7 @@ We collect here info on weekly tasks that are due on the following dates.
 #### 6. Due on 29/11/2016
 - [ ] Grasp with object in the first hand in a stable and fixed position  (see [#15](https://github.com/tacman-fp7/handover/issues/15#issuecomment-262819697))
 - [ ] Grasp with Roncone's work 
+- [x] Have a look to Roncone's work (close chain: how to invert chain)
 
 
 
