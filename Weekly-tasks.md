@@ -36,8 +36,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Have a look to Roncone's work (close chain: how to invert chain)
 
 #### 7. Due on 05/12/2016
-- [x] Pose selection (invert kinematics, see these [instructions](https://github.com/robotology/QA/issues/158))
-- [ ] Fix limits of coarse filter (enhanchement)
+- [x] Pose selection (invert kinematics, see these [instructions](https://github.com/robotology/QA/issues/158)
 - [x] Check Darmstadt tools
 - [x] Design of experiments (Massimo) (see [#16](../issues/16))
 
@@ -45,6 +44,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] Mission debriefing (issues [#16](https://github.com/tacman-fp7/handover/issues/16#issue-193354811) and [#17](https://github.com/tacman-fp7/handover/issues/17#issue-193362435))
 - [ ] Grasping pose selection (finalize code, see [#15](https://github.com/tacman-fp7/handover/issues/15#issuecomment-264888450))
 - [ ] Darmstadt to push their code 
+- [ ] Fix limits of coarse filter (see [#18](https://github.com/tacman-fp7/handover/issues/18#issue-193537216))
 
 
 
