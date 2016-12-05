@@ -48,7 +48,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] Pose selection (invert kinematics, see these [instructions](https://github.com/robotology/QA/issues/158))
 - [ ] Fix limits of coarse filter (enhanchement)
 - [ ] Check Darmstadt tools
-- [ ] Design of experiments (Massimo)
+- [x] Design of experiments (Massimo) (see [#16](../issues/16))
 
 
 
