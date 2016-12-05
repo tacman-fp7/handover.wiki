@@ -50,5 +50,10 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] Check Darmstadt tools
 - [x] Design of experiments (Massimo) (see [#16](../issues/16))
 
+#### 8. Due on 19/12/2016
+- [ ] Mission debriefing (issues [#16](https://github.com/tacman-fp7/handover/issues/16#issue-193354811) and [#17](https://github.com/tacman-fp7/handover/issues/17#issue-193362435))
+- [ ] Grasping pose selection (finalize code)
+- [ ] Darmstadt to push their code 
+
 
 
