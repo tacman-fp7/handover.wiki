@@ -41,7 +41,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Design of experiments (Massimo) (see [#16](../issues/16))
 
 #### 8. Due on 19/12/2016
-- [ ] Mission debriefing (issues [#16](https://github.com/tacman-fp7/handover/issues/16#issue-193354811) and [#17](https://github.com/tacman-fp7/handover/issues/17#issue-193362435))
+- [x] Mission debriefing (issues [#16](https://github.com/tacman-fp7/handover/issues/16#issue-193354811) and [#17](https://github.com/tacman-fp7/handover/issues/17#issue-193362435))
 - [x] Grasping pose selection (see #15 [on the robot](https://github.com/tacman-fp7/handover/issues/15#issuecomment-265692371) and [on the simulator](https://github.com/tacman-fp7/handover/issues/15#issuecomment-265756174))
 - [ ] Darmstadt to push their code 
 - [ ] Fix limits of coarse filter (see [#18](https://github.com/tacman-fp7/handover/issues/18#issue-193537216))
