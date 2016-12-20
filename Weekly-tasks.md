@@ -46,7 +46,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] Darmstadt to push their code 
 - [ ] Fix limits of coarse filter (see [#18](https://github.com/tacman-fp7/handover/issues/18#issue-193537216))
 
-Due on ??/01/2017
+#### 9. Due on ??/01/2017
 - [x] Code structure handover [**to be discussed**]
 - [x] Integrate Roncone's work [**to be discussed**]
 
