@@ -45,6 +45,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Grasping pose selection (see #15 [on the robot](https://github.com/tacman-fp7/handover/issues/15#issuecomment-265692371) and [on the simulator](https://github.com/tacman-fp7/handover/issues/15#issuecomment-265756174))
 - [ ] Darmstadt to push their code 
 - [ ] Fix limits of coarse filter (see [#18](https://github.com/tacman-fp7/handover/issues/18#issue-193537216))
+- [x] Check the status of the iCub in Darmstadt (see [#16](../issues/16))
 
 #### 9. Due on ??/01/2017
 - [x] Code structure handover [**to be discussed**]
