@@ -48,7 +48,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Check the status of the iCub in Darmstadt and test the stable grasp task (see [#16](../issues/16))
 
 #### 9. Due on 10/01/2017
-- [ ] Test pose-selection with one hand (after data acquisition)
+- [x] Test pose-selection with one hand (after data acquisition, see [#15](https://github.com/tacman-fp7/handover/issues/15#issuecomment-269458741))
 - [ ] Use and implement Roncone's theoretical work (iKin also in pose-selection)
 - [ ] Code refactoring (use both hands)
 - [ ] Improve thumb strength 
