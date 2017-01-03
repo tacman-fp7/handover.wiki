@@ -49,7 +49,7 @@ We collect here info on weekly tasks that are due on the following dates.
 
 #### 9. Due on 10/01/2017
 - [x] Test pose-selection with one hand (after data acquisition, see [#15](https://github.com/tacman-fp7/handover/issues/15#issuecomment-269458741))
-- [ ] Use and implement Roncone's theoretical work (iKin also in pose-selection)
+- [ ] Use and implement Roncone's theoretical work  - iKin also in pose-selection (updated results available at [#20](https://github.com/tacman-fp7/handover/issues/20#issuecomment-270098356))
 - [ ] Code refactoring (use both hands)
 - [ ] Improve thumb strength 
  
