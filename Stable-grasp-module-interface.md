@@ -18,5 +18,5 @@ This page describes how to use the stable grasp module in the specific context o
   - `grasp` runs the stable grasp task,
   - `open` stops the current task and opens the hand,
   - `set grip_strength <value>` sets the grip strength to the desired value (by default it is **60**),
-  - `set object_position <desiredPosition>` changes the object inclination, possible values for `<desiredPosition>` are **stable**/**inclined**.
-  - `quit` closes the module
+  - `set object_position <desiredPosition>` changes the object inclination, possible values for `<desiredPosition>` are **stable**/**inclined**,
+  - `quit` closes the module,
