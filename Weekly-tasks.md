@@ -52,4 +52,10 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Use and implement Roncone's theoretical work  - iKin also in pose-selection (updated results available at [#20](https://github.com/tacman-fp7/handover/issues/20#issuecomment-271331009))
 - [x] Code refactoring (use both hands) (see [#23](../issues/23))
 - [x] Improve thumb strength (see [#24](../issues/24))
+
+#### 10. Due on 17/01/2017
+
+- [ ] Select objects
+- [ ] Two arms chain to be tested on the robot (blacky)
+- [ ] Right hand as first hand
  
