@@ -56,6 +56,6 @@ We collect here info on weekly tasks that are due on the following dates.
 #### 10. Due on 17/01/2017
 
 - [ ] Select objects
-- [ ] Two arms chain to be tested on the robot (blacky)
+- [ ] Test on the robot (blacky)
 - [ ] Right hand as first hand
  
