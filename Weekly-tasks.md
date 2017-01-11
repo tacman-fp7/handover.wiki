@@ -56,6 +56,6 @@ We collect here info on weekly tasks that are due on the following dates.
 #### 10. Due on 17/01/2017
 
 - [ ] Select objects
-- [ ] Test on the robot (blacky)
+- [ ] Test on the robot (see [#25](https://github.com/tacman-fp7/handover/issues/25))
 - [ ] Right hand as first hand
  
