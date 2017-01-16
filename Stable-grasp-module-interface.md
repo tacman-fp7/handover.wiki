@@ -7,7 +7,7 @@ This page describes how to use the stable grasp module in the specific context o
 * Make sure that the skin is enabled and check through `skinManagerGui` that:
   - the binarization filter is disabled,
   - the smooth factor is enabled and set to **0.5**,
-  - the compensation gain and the contact compensation gain are set to **0.1** and **0**, respectively.
+  - the compensation gain and the contact compensation gain are set to **0.01** and **0**, respectively.
 * Run `stableGrasp --from confStableGraspHandover.ini --whichHand <whichHand> --whichICub <whichICub>`, where:
   - `<whichHand>` can be set to **left**/**right**,
   - `<whichICub>` can be set to **black**/**purple**/**darmstadt**.
