@@ -55,7 +55,7 @@ We collect here info on weekly tasks that are due on the following dates.
 
 #### 10. Due on 17/01/2017
 
-- [x] Select objects
+- [x] Select objects (see [#14](https://github.com/tacman-fp7/handover/issues/14#issuecomment-272234345))
 - [x] Test on the robot (see [#25](https://github.com/tacman-fp7/handover/issues/25))
 - [x] Right hand as first hand
 
