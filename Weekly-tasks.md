@@ -55,7 +55,15 @@ We collect here info on weekly tasks that are due on the following dates.
 
 #### 10. Due on 17/01/2017
 
-- [ ] Select objects
-- [ ] Test on the robot (see [#25](https://github.com/tacman-fp7/handover/issues/25))
-- [ ] Right hand as first hand
+- [x] Select objects
+- [x] Test on the robot (see [#25](https://github.com/tacman-fp7/handover/issues/25))
+- [x] Right hand as first hand
+
+#### 11. Due on 24/01/2017
+
+- [ ] Approach strategy (two arms separately, rotate and move separately, way-points, increase distances)
+- [ ] Tests on the robot (until an handover is performed)
+- [ ] Check automatically quality of blobs
+- [ ] Recognition 
+
  
