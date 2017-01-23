@@ -62,7 +62,7 @@ We collect here info on weekly tasks that are due on the following dates.
 #### 11. Due on 24/01/2017
 
 - [x] Approach strategy (two arms separately, rotate and move separately, way-points, increase distances , [see #27](https://github.com/tacman-fp7/handover/issues/27#issuecomment-273775015))
-- [ ] Tests on the robot (until an handover is performed)
+- [x] Tests on the robot ()
 - [ ] Check automatically quality of blobs (if handover is correctly performed)
 - [ ] Recognition 
 
