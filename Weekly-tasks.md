@@ -67,7 +67,7 @@ We collect here info on weekly tasks that are due on the following dates.
 - [ ] Recognition 
 
 
-#### Due on ...
+#### 12. Due on 31/01/2017
 
-- [ ] joints space -> small delta -> waypoints found with closed chain ( very fine, small delta-d, huge delta-t -> then in cartesian with velocity mode is fine)
-- [ ] all in cartesian space at the end
+- [ ]  check if we can reach the waypoints by solving the closed-chain kinematics. The closed chain approach in the joints space with very small distances between the waypoints should be equivalent to a velocity control mode in the cartesian space 
+- [ ] [alternatively] control all robot movements in the cartesian space
