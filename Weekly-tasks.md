@@ -65,5 +65,3 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x] Tests on the robot ([see #25](https://github.com/tacman-fp7/handover/issues/25#issuecomment-274479906))
 - [ ] Check automatically quality of blobs (if handover is correctly performed)
 - [ ] Recognition 
-
- 
