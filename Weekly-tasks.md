@@ -71,4 +71,5 @@ We collect here info on weekly tasks that are due on the following dates.
 
  :x:  check if we can reach the waypoints by solving the closed-chain kinematics. The closed chain approach in the joints space with very small distances between the waypoints should be equivalent to a velocity control mode in the cartesian space 
 - [x]  control all robot movements in the cartesian space
-(discussion in []())
+
+(discussion in [#29](https://github.com/tacman-fp7/handover/issues/29))
