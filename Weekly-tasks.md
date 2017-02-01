@@ -73,3 +73,10 @@ We collect here info on weekly tasks that are due on the following dates.
 - [x]  control all robot movements in the cartesian space
 
 (discussion in [#29](https://github.com/tacman-fp7/handover/issues/29))
+
+#### 13. Due on 09/01/2017
+
+- [x] added basic `lua` script (commit [02fa9a1](https://github.com/tacman-fp7/handover/commit/02fa9a1e901dc28628e280d6fb5a7f31ac5f2b33))
+- [ ] check all `iCubDarmstadt01` functionalities 
+- [ ] test handover on `iCubDarmstadt01` (see [#29](https://github.com/tacman-fp7/handover/issues/28))
+- [ ] test automatic selection of point clouds (see [#30](https://github.com/tacman-fp7/handover/issues/30))
