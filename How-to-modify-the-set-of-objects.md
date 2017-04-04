@@ -40,6 +40,13 @@ modelFile1    model-of-object-with-index-1
 ```
 
 ### Pose selection module
-Once the object is selected 
+Once the object is selected in the in-hand localization module, this is automatically sent to and used also by the pose-selection module.
+In order to correct provide the files with the pose candidates for the object of interest, it's enough to rename all the files as follows:
+
+- for example for object 0:
+```
+file containing the position candidates    -> positions0.off
+file containing the orientation candidates -> orientation-<secondHand>0.txt
+```
 
 
