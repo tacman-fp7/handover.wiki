@@ -31,7 +31,7 @@ domino -> 0;
 jello  -> 1;
 ...
 ```
-The, the user should specify the object model in the `config.ini` file as follows:
+Then, the user should specify the object model in the `config.ini` file as follows:
 
 ```
 modelFile0    model-of-object-with-index-0
