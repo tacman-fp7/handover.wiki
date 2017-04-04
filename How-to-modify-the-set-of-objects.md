@@ -15,7 +15,7 @@ dictionary         (domino, jello, soup, chips, cup, mustard)
 
 ### In-hand localization
 
-In this module, we need to pass the algorithm the mesh model of each objects.
+In this module, we need to pass the algorithm the mesh model of each object.
 At this aim, the user has to define all the object models in the [`config.ini`](https://github.com/tacman-fp7/handover/blob/devel/src/in-hand-localization/localizer/app/conf/config.ini) according to the index they have in the dictionary.
 
 If the dictionary is:
